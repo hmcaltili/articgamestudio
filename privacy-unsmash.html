@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Unsmash Privacy Policy — Artic Game Studio. No personal data is collected, stored or shared." />
+  <title>Privacy Policy — Unsmash | Artic Game Studio</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .legal-page { padding: 9rem 0 6rem; min-height: 100vh; }
+    .legal-header { margin-bottom: 3rem; }
+    .legal-header h1 {
+      font-family: var(--font-display); font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 800; letter-spacing: -0.02em; margin-bottom: 0.5rem;
+    }
+    .legal-header p { color: var(--text-muted); font-size: 0.88rem; }
+    .legal-body {
+      background: var(--bg-glass);
+      border: 1px solid var(--bg-glass-border);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.75rem, 4vw, 3rem);
+      display: flex; flex-direction: column; gap: 0;
+    }
+    .legal-section {
+      padding: 1.75rem 0;
+      border-bottom: 1px solid var(--bg-glass-border);
+    }
+    .legal-section:first-child { padding-top: 0; }
+    .legal-section:last-child { padding-bottom: 0; border-bottom: none; }
+    .legal-section h2 {
+      font-family: var(--font-display); font-size: 1.1rem; font-weight: 700;
+      margin-bottom: 0.85rem; color: var(--text-primary);
+      display: flex; align-items: center; gap: 0.6rem;
+    }
+    .legal-section h2 .section-num {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 28px; height: 28px; flex-shrink: 0;
+      background: rgba(124,58,237,0.14);
+      border: 1px solid rgba(124,58,237,0.28);
+      border-radius: 8px;
+      font-size: 0.75rem; color: var(--purple-400); font-weight: 800;
+    }
+    .legal-section p, .legal-section ul {
+      color: var(--text-secondary); font-size: 0.93rem; line-height: 1.8;
+    }
+    .legal-section p + p { margin-top: 0.75rem; }
+    .legal-section ul { padding-left: 1.4rem; display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.5rem; }
+    .legal-section li::marker { color: var(--purple-400); }
+    .legal-section strong { color: var(--text-primary); font-weight: 700; }
+    .contact-detail-list { list-style: none !important; padding-left: 0 !important; }
+    .contact-detail-list li {
+      display: flex; align-items: flex-start; gap: 0.6rem;
+      padding: 0.45rem 0.75rem;
+      background: rgba(255,255,255,0.03);
+      border-radius: 8px; margin-bottom: 0.4rem;
+    }
+    .contact-detail-list li span.label {
+      color: var(--text-muted); font-size: 0.82rem; min-width: 180px; flex-shrink: 0;
+    }
+    .contact-detail-list li span.value {
+      color: var(--text-secondary); font-size: 0.88rem; word-break: break-all;
+    }
+    .legal-link { color: var(--purple-400); transition: color 0.2s; }
+    .legal-link:hover { color: var(--purple-500); }
+    .back-link {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: var(--purple-400); font-size: 0.88rem; font-weight: 600;
+      margin-bottom: 2.5rem; transition: gap 0.2s ease;
+    }
+    .back-link:hover { gap: 12px; }
+    .intro-block {
+      background: rgba(124,58,237,0.07);
+      border: 1px solid rgba(124,58,237,0.18);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.5rem;
+      color: var(--text-secondary); font-size: 0.92rem; line-height: 1.8;
+      margin-bottom: 1.5rem;
+    }
+    .game-badge {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: rgba(124,58,237,0.12);
+      border: 1px solid rgba(124,58,237,0.25);
+      border-radius: var(--radius-full);
+      padding: 0.35rem 1rem;
+      font-size: 0.8rem; font-weight: 700; color: var(--purple-400);
+      margin-bottom: 1rem;
+      letter-spacing: 0.04em;
+    }
+    .platform-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+    .platform-badge {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--bg-glass-border);
+      border-radius: 8px;
+      padding: 0.3rem 0.75rem;
+      font-size: 0.78rem; font-weight: 600; color: var(--text-muted);
+    }
+    .app-id-block {
+      background: rgba(52,168,83,0.06);
+      border: 1px solid rgba(52,168,83,0.2);
+      border-radius: var(--radius-md);
+      padding: 0.9rem 1.25rem;
+      color: var(--text-secondary); font-size: 0.88rem; line-height: 1.7;
+      margin-bottom: 1.25rem;
+    }
+    .app-id-block code {
+      font-family: 'Courier New', monospace;
+      font-size: 0.83rem; color: #34a853;
+      background: rgba(52,168,83,0.1);
+      padding: 0.1rem 0.4rem; border-radius: 4px;
+    }
+    /* Language divider */
+    .lang-divider {
+      display: flex; align-items: center; gap: 1rem;
+      margin: 3.5rem 0 2rem;
+    }
+    .lang-divider::before, .lang-divider::after {
+      content: ''; flex: 1;
+      height: 1px; background: var(--bg-glass-border);
+    }
+    .lang-divider span {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      font-size: 0.78rem; font-weight: 700; color: var(--text-muted);
+      letter-spacing: 0.08em; text-transform: uppercase;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--bg-glass-border);
+      border-radius: var(--radius-full);
+      padding: 0.3rem 1rem;
+    }
+    .tr-intro-block {
+      background: rgba(220,38,38,0.05);
+      border: 1px solid rgba(220,38,38,0.15);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.5rem;
+      color: var(--text-secondary); font-size: 0.92rem; line-height: 1.8;
+      margin-bottom: 1.5rem;
+    }
+    .kvkk-badge {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: rgba(220,38,38,0.08);
+      border: 1px solid rgba(220,38,38,0.2);
+      border-radius: var(--radius-full);
+      padding: 0.3rem 0.85rem;
+      font-size: 0.75rem; font-weight: 700; color: #f87171;
+      margin-bottom: 0.75rem; letter-spacing: 0.04em;
+    }
+  </style>
+</head>
+<body class="loaded">
+<div class="noise-overlay" aria-hidden="true"></div>
+
+<nav class="nav scrolled" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="Artic Game Studio">
+      <img src="logo.svg" alt="Artic Game Studio Logo" class="nav-logo-img" />
+      <span class="nav-logo-text">Artic Game Studio</span>
+    </a>
+    <div class="nav-center">
+      <a href="privacy.html" class="nav-link" id="nav-priv">Privacy Policy</a>
+      <a href="terms.html" class="nav-link" id="nav-terms">Terms of Service</a>
+      <a href="index.html#contact" class="nav-link" id="nav-contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main class="legal-page">
+  <div class="container">
+    <div class="legal-header">
+      <h1>Privacy <span class="gradient-text">Policy</span></h1>
+      <div class="platform-badges">
+        <span class="platform-badge">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.35.19.77.19 1.15-.01l11.35-6.56-2.48-2.48-10.02 9.05zM.27 1.24C.1 1.57 0 1.95 0 2.38v19.24c0 .43.1.81.27 1.14l.07.07 10.78-10.78v-.26L.34 1.17l-.07.07zM20.48 10.31l-2.61-1.51-2.77 2.77 2.77 2.77 2.63-1.52c.75-.43.75-1.13-.02-1.51zM4.33.25L15.68 6.81l-2.48 2.48L3.18.24c.38-.21.8-.21 1.15.01z"/></svg>
+          Google Play
+        </span>
+      </div>
+      <p style="margin-top:0.75rem;">Last updated: 24 December 2026 &nbsp;&middot;&nbsp; Developer: Artic Game Studio (Hamza Mucahit Caltili)</p>
+    </div>
+
+    <div class="app-id-block">
+      This Privacy Policy applies to the mobile application <strong>Unsmash</strong> (<code>com.articgamestudio.unsmash</code>), published by <strong>Artic Game Studio</strong>.
+    </div>
+
+    <div class="intro-block">
+      <strong>Unsmash does not collect, store or share any personal data.</strong>
+      <br /><br />
+      The game runs entirely on your device. It requires no internet connection and no account, shows no advertisements, offers no purchases, and sends no data to any server.
+    </div>
+
+    <div class="legal-body">
+
+      <div class="legal-section">
+        <h2><span class="section-num">1</span>Data We Do Not Collect</h2>
+        <p>This application collects <strong>none</strong> of the following:</p>
+        <ul>
+          <li>Name, email address or other personal identifiers</li>
+          <li>Location data</li>
+          <li>Device identifiers or advertising ID</li>
+          <li>Contacts, photos, camera or microphone data</li>
+          <li>Usage analytics, crash reports or behavioural data</li>
+          <li>IP address or network information</li>
+        </ul>
+        <p style="margin-top:0.75rem;">The application never asks you for a device permission. It uses only the standard vibration permission, which gives access to no data.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">2</span>Information Stored on Your Device</h2>
+        <p>To save your progress, some information is kept <strong>only in your device's local storage</strong>:</p>
+        <ul>
+          <li>Your current level</li>
+          <li>Your sound and vibration settings</li>
+        </ul>
+        <p style="margin-top:0.75rem;">This information <strong>never leaves your device</strong>. It does not reach us or any third party. It is deleted completely when you uninstall the app or clear its data.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">3</span>Third-Party Services</h2>
+        <p>The application uses <strong>no third-party services</strong>. There is no advertising network, analytics tool, social media integration or cloud service.</p>
+        <p>Unsmash is <strong>free</strong> and has no in-app purchases. You download it from Google Play. Google shows us overall statistics about the app, such as the number of installs and crashes, under its own <a href="https://policies.google.com/privacy" class="legal-link" target="_blank" rel="noopener noreferrer">privacy policy</a>. These figures do not identify you.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">4</span>Device Features</h2>
+        <p>The application uses one device feature:</p>
+        <ul>
+          <li><strong>Vibration</strong> — For in-game feedback. Can be turned off in the pause menu. Collects no data.</li>
+        </ul>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">5</span>Children's Privacy</h2>
+        <p>Because the application collects no data from anyone, it collects no data from children either. No information is knowingly or unknowingly obtained from users under 13.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">6</span>Your Rights</h2>
+        <p>Since we collect no personal data, there is nothing to request deletion, correction or portability of — we hold no data about you.</p>
+        <p>As no personal data is processed, GDPR data subject rights (access, rectification, erasure, portability) do not apply in practice.</p>
+        <p>You can delete your locally stored progress at any time: by uninstalling the app, or by clearing the app's data in your device settings.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">7</span>Changes</h2>
+        <p>If this policy changes, the updated version will be published on this page and the date above will be revised. If a feature that collects data is ever added, for example analytics or advertising, it will be described here before the app update.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">8</span>Contact</h2>
+        <ul class="contact-detail-list">
+          <li>
+            <span class="label">Official Support Email</span>
+            <span class="value"><a href="mailto:contact@articgamestudio.com" class="legal-link">contact@articgamestudio.com</a></span>
+          </li>
+          <li>
+            <span class="label">Studio</span>
+            <span class="value">Artic Game Studio &mdash; Uskudar, Istanbul, Turkiye</span>
+          </li>
+          <li>
+            <span class="label">Developer</span>
+            <span class="value">Hamza Mucahit Caltili</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- ===== TURKISH / TÜRKÇE ===== -->
+    <div class="lang-divider"><span>🇹🇷 Türkçe / Turkish</span></div>
+
+    <div class="kvkk-badge">KVKK &amp; Türkiye</div>
+    <div style="margin-bottom:2rem;">
+      <div class="section-tag">Yasal</div>
+      <h2 style="font-family:var(--font-display);font-size:clamp(1.5rem,4vw,2.2rem);font-weight:800;letter-spacing:-0.02em;margin-bottom:0.5rem;">Gizlilik <span class="gradient-text">Politikası</span></h2>
+      <p style="color:var(--text-muted);font-size:0.88rem;">Son güncelleme: 24 Aralık 2026 &nbsp;&middot;&nbsp; Geliştirici: Artic Game Studio (Hamza Mücahit Çaltılı)</p>
+    </div>
+
+    <div class="app-id-block" style="border-color:rgba(220,38,38,0.2);background:rgba(220,38,38,0.04);">
+      Bu Gizlilik Politikası, <strong>Artic Game Studio</strong> tarafından yayımlanan <strong>Unsmash</strong> (<code>com.articgamestudio.unsmash</code>) mobil uygulamasına aittir.
+    </div>
+
+    <div class="tr-intro-block">
+      <strong>Unsmash hiçbir kişisel veri toplamaz, depolamaz veya paylaşmaz.</strong>
+      <br /><br />
+      Uygulama tamamen cihazınızda çalışır. İnternet bağlantısı veya hesap gerektirmez, reklam göstermez, satın alma içermez ve hiçbir sunucuya veri göndermez.
+    </div>
+
+    <div class="legal-body" style="margin-top:0;">
+
+      <div class="legal-section">
+        <h2><span class="section-num">1</span>Toplamadığımız Veriler</h2>
+        <p>Bu uygulama aşağıdakilerin <strong>hiçbirini</strong> toplamaz:</p>
+        <ul>
+          <li>Ad, e-posta adresi veya diğer kişisel tanımlayıcılar</li>
+          <li>Konum verisi</li>
+          <li>Cihaz tanımlayıcıları veya reklam kimliği</li>
+          <li>Kişiler, fotoğraflar, kamera veya mikrofon verisi</li>
+          <li>Kullanım analitiği, kilitlenme raporları veya davranışsal veri</li>
+          <li>IP adresi veya ağ bilgisi</li>
+        </ul>
+        <p style="margin-top:0.75rem;">Uygulama sizden hiçbir cihaz izni istemez. Yalnızca standart titreşim iznini kullanır; bu izin hiçbir veriye erişim sağlamaz.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">2</span>Cihazınızda Saklanan Bilgiler</h2>
+        <p>İlerlemenizi kaydetmek için bazı bilgiler <strong>yalnızca cihazınızın yerel depolama alanında</strong> saklanır:</p>
+        <ul>
+          <li>Mevcut seviyeniz</li>
+          <li>Ses ve titreşim ayarlarınız</li>
+        </ul>
+        <p style="margin-top:0.75rem;">Bu bilgiler <strong>cihazınızı asla terk etmez</strong>. Bize veya herhangi bir üçüncü tarafa ulaşmaz. Uygulamayı kaldırdığınızda veya verilerini temizlediğinizde tamamen silinir.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">3</span>Üçüncü Taraf Hizmetler</h2>
+        <p>Uygulama <strong>hiçbir üçüncü taraf hizmet</strong> kullanmaz. Reklam ağı, analitik aracı, sosyal medya entegrasyonu veya bulut hizmeti bulunmamaktadır.</p>
+        <p>Unsmash <strong>ücretsizdir</strong> ve uygulama içi satın alma içermez. Oyunu Google Play üzerinden indirirsiniz. Google, uygulamayla ilgili yükleme ve kilitlenme sayısı gibi genel istatistikleri kendi <a href="https://policies.google.com/privacy" class="legal-link" target="_blank" rel="noopener noreferrer">gizlilik politikası</a> kapsamında bize gösterir. Bu sayılar sizi tanımlamaz.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">4</span>Cihaz Özellikleri</h2>
+        <p>Uygulama bir cihaz özelliği kullanır:</p>
+        <ul>
+          <li><strong>Titreşim</strong> — Oyun içi geri bildirim için. Duraklatma menüsünden kapatılabilir. Veri toplamaz.</li>
+        </ul>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">5</span>Çocukların Gizliliği</h2>
+        <p>Uygulama hiç kimseden veri toplamadığı için çocuklardan da veri toplamaz. 13 yaşın altındaki kullanıcılardan bilerek veya bilmeyerek hiçbir bilgi edinilmez.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">6</span>Haklarınız &amp; KVKK</h2>
+        <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında kişisel veri işlenmediğinden, erişim, düzeltme, silme veya taşınabilirlik hakkı pratikte uygulanamamaktadır — hakkınızda hiçbir veri bulundurmuyoruz.</p>
+        <p>Kişisel veri işlenmediğinden GDPR kapsamındaki veri sahibi hakları (erişim, düzeltme, silme, taşınabilirlik) da pratikte geçerli değildir.</p>
+        <p>Yerel olarak saklanan oyun ilerlemenizi istediğiniz zaman silebilirsiniz: uygulamayı kaldırarak ya da cihaz ayarlarından uygulama verilerini temizleyerek.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">7</span>Değişiklikler</h2>
+        <p>Bu politikada değişiklik yapılması hâlinde güncel sürüm bu sayfada yayımlanacak ve yukarıdaki tarih güncellenecektir. Analitik veya reklam gibi veri toplayan bir özellik eklenirse, uygulama güncellemesinden önce burada açıklanacaktır.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">8</span>İletişim</h2>
+        <ul class="contact-detail-list">
+          <li>
+            <span class="label">Destek E-postası</span>
+            <span class="value"><a href="mailto:contact@articgamestudio.com" class="legal-link">contact@articgamestudio.com</a></span>
+          </li>
+          <li>
+            <span class="label">Stüdyo</span>
+            <span class="value">Artic Game Studio &mdash; Üsküdar, İstanbul, Türkiye</span>
+          </li>
+          <li>
+            <span class="label">Geliştirici</span>
+            <span class="value">Hamza Mücahit Çaltılı</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</main>
+
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="logo.svg" alt="" class="footer-logo-img" aria-hidden="true" />
+        <span>&copy; 2026 Artic Game Studio. All rights reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html" id="gpsa-footer-privacy">Privacy Policy</a>
+        <a href="terms.html" id="gpsa-footer-terms">Terms of Service</a>
+        <a href="index.html#contact" id="gpsa-footer-contact">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
