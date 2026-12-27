@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Night Kiosk Privacy Policy — Artic Game Studio. No personal data is collected, stored or shared." />
+  <title>Privacy Policy — Night Kiosk | Artic Game Studio</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .legal-page { padding: 9rem 0 6rem; min-height: 100vh; }
+    .legal-header { margin-bottom: 3rem; }
+    .legal-header h1 {
+      font-family: var(--font-display); font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 800; letter-spacing: -0.02em; margin-bottom: 0.5rem;
+    }
+    .legal-header p { color: var(--text-muted); font-size: 0.88rem; }
+    .legal-body {
+      background: var(--bg-glass);
+      border: 1px solid var(--bg-glass-border);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.75rem, 4vw, 3rem);
+      display: flex; flex-direction: column; gap: 0;
+    }
+    .legal-section {
+      padding: 1.75rem 0;
+      border-bottom: 1px solid var(--bg-glass-border);
+    }
+    .legal-section:first-child { padding-top: 0; }
+    .legal-section:last-child { padding-bottom: 0; border-bottom: none; }
+    .legal-section h2 {
+      font-family: var(--font-display); font-size: 1.1rem; font-weight: 700;
+      margin-bottom: 0.85rem; color: var(--text-primary);
+      display: flex; align-items: center; gap: 0.6rem;
+    }
+    .legal-section h2 .section-num {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 28px; height: 28px; flex-shrink: 0;
+      background: rgba(124,58,237,0.14);
+      border: 1px solid rgba(124,58,237,0.28);
+      border-radius: 8px;
+      font-size: 0.75rem; color: var(--purple-400); font-weight: 800;
+    }
+    .legal-section p, .legal-section ul {
+      color: var(--text-secondary); font-size: 0.93rem; line-height: 1.8;
+    }
+    .legal-section p + p { margin-top: 0.75rem; }
+    .legal-section ul { padding-left: 1.4rem; display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.5rem; }
+    .legal-section li::marker { color: var(--purple-400); }
+    .legal-section strong { color: var(--text-primary); font-weight: 700; }
+    .contact-detail-list { list-style: none !important; padding-left: 0 !important; }
+    .contact-detail-list li {
+      display: flex; align-items: flex-start; gap: 0.6rem;
+      padding: 0.45rem 0.75rem;
+      background: rgba(255,255,255,0.03);
+      border-radius: 8px; margin-bottom: 0.4rem;
+    }
+    .contact-detail-list li span.label {
+      color: var(--text-muted); font-size: 0.82rem; min-width: 180px; flex-shrink: 0;
+    }
+    .contact-detail-list li span.value {
+      color: var(--text-secondary); font-size: 0.88rem; word-break: break-all;
+    }
+    .legal-link { color: var(--purple-400); transition: color 0.2s; }
+    .legal-link:hover { color: var(--purple-500); }
+    .back-link {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: var(--purple-400); font-size: 0.88rem; font-weight: 600;
+      margin-bottom: 2.5rem; transition: gap 0.2s ease;
+    }
+    .back-link:hover { gap: 12px; }
+    .intro-block {
+      background: rgba(124,58,237,0.07);
+      border: 1px solid rgba(124,58,237,0.18);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.5rem;
+      color: var(--text-secondary); font-size: 0.92rem; line-height: 1.8;
+      margin-bottom: 1.5rem;
+    }
+    .game-badge {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: rgba(124,58,237,0.12);
+      border: 1px solid rgba(124,58,237,0.25);
+      border-radius: var(--radius-full);
+      padding: 0.35rem 1rem;
+      font-size: 0.8rem; font-weight: 700; color: var(--purple-400);
+      margin-bottom: 1rem;
+      letter-spacing: 0.04em;
+    }
+    .platform-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+    .platform-badge {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--bg-glass-border);
+      border-radius: 8px;
+      padding: 0.3rem 0.75rem;
+      font-size: 0.78rem; font-weight: 600; color: var(--text-muted);
+    }
+    .app-id-block {
+      background: rgba(52,168,83,0.06);
+      border: 1px solid rgba(52,168,83,0.2);
+      border-radius: var(--radius-md);
+      padding: 0.9rem 1.25rem;
+      color: var(--text-secondary); font-size: 0.88rem; line-height: 1.7;
+      margin-bottom: 1.25rem;
+    }
+    .app-id-block code {
+      font-family: 'Courier New', monospace;
+      font-size: 0.83rem; color: #34a853;
+      background: rgba(52,168,83,0.1);
+      padding: 0.1rem 0.4rem; border-radius: 4px;
+    }
+    /* Language divider */
+    .lang-divider {
+      display: flex; align-items: center; gap: 1rem;
+      margin: 3.5rem 0 2rem;
+    }
+    .lang-divider::before, .lang-divider::after {
+      content: ''; flex: 1;
+      height: 1px; background: var(--bg-glass-border);
+    }
+    .lang-divider span {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      font-size: 0.78rem; font-weight: 700; color: var(--text-muted);
+      letter-spacing: 0.08em; text-transform: uppercase;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--bg-glass-border);
+      border-radius: var(--radius-full);
+      padding: 0.3rem 1rem;
+    }
+    .tr-intro-block {
+      background: rgba(220,38,38,0.05);
+      border: 1px solid rgba(220,38,38,0.15);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.5rem;
+      color: var(--text-secondary); font-size: 0.92rem; line-height: 1.8;
+      margin-bottom: 1.5rem;
+    }
+    .kvkk-badge {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: rgba(220,38,38,0.08);
+      border: 1px solid rgba(220,38,38,0.2);
+      border-radius: var(--radius-full);
+      padding: 0.3rem 0.85rem;
+      font-size: 0.75rem; font-weight: 700; color: #f87171;
+      margin-bottom: 0.75rem; letter-spacing: 0.04em;
+    }
+  </style>
+</head>
+<body class="loaded">
+<div class="noise-overlay" aria-hidden="true"></div>
+
+<nav class="nav scrolled" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="Artic Game Studio">
+      <img src="logo.svg" alt="Artic Game Studio Logo" class="nav-logo-img" />
+      <span class="nav-logo-text">Artic Game Studio</span>
+    </a>
+    <div class="nav-center">
+      <a href="privacy.html" class="nav-link" id="nav-priv">Privacy Policy</a>
+      <a href="terms.html" class="nav-link" id="nav-terms">Terms of Service</a>
+      <a href="index.html#contact" class="nav-link" id="nav-contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main class="legal-page">
+  <div class="container">
+    <div class="legal-header">
+      <h1>Privacy <span class="gradient-text">Policy</span></h1>
+      <div class="platform-badges">
+        <span class="platform-badge">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.35.19.77.19 1.15-.01l11.35-6.56-2.48-2.48-10.02 9.05zM.27 1.24C.1 1.57 0 1.95 0 2.38v19.24c0 .43.1.81.27 1.14l.07.07 10.78-10.78v-.26L.34 1.17l-.07.07zM20.48 10.31l-2.61-1.51-2.77 2.77 2.77 2.77 2.63-1.52c.75-.43.75-1.13-.02-1.51zM4.33.25L15.68 6.81l-2.48 2.48L3.18.24c.38-.21.8-.21 1.15.01z"/></svg>
+          Google Play
+        </span>
+        <span class="platform-badge">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 12.54c-.03-2.6 2.12-3.85 2.22-3.91-1.21-1.77-3.09-2.01-3.76-2.04-1.6-.16-3.13.94-3.94.94-.81 0-2.07-.92-3.4-.9-1.75.03-3.37 1.02-4.27 2.58-1.82 3.16-.47 7.84 1.31 10.41.87 1.26 1.9 2.67 3.26 2.62 1.31-.05 1.8-.85 3.38-.85 1.58 0 2.03.85 3.41.82 1.41-.02 2.3-1.28 3.16-2.55.99-1.46 1.4-2.88 1.43-2.95-.03-.01-2.74-1.05-2.8-4.17zM14.46 4.9c.72-.87 1.21-2.09 1.07-3.3-1.04.04-2.3.69-3.04 1.56-.67.77-1.25 2.01-1.1 3.19 1.16.09 2.35-.59 3.07-1.45z"/></svg>
+          App Store
+        </span>
+      </div>
+      <p style="margin-top:0.75rem;">Last updated: 27 December 2026 &nbsp;&middot;&nbsp; Developer: Artic Game Studio (Hamza Mucahit Caltili)</p>
+    </div>
+
+    <div class="app-id-block">
+      This Privacy Policy applies to the mobile application <strong>Night Kiosk</strong> (<code>com.articgamestudio.nightkiosk</code>) for Android and iOS, published by <strong>Artic Game Studio</strong>.
+    </div>
+
+    <div class="intro-block">
+      <strong>We do not collect, store or share any personal data through Night Kiosk.</strong>
+      <br /><br />
+      The game runs on your device and works offline. It requires no account, shows no advertisements and has no analytics. It goes online only for the store's own services: the one-time purchase, leaderboards and the rating window.
+    </div>
+
+    <div class="legal-body">
+
+      <div class="legal-section">
+        <h2><span class="section-num">1</span>Data We Do Not Collect</h2>
+        <p>This application collects <strong>none</strong> of the following:</p>
+        <ul>
+          <li>Name, email address or other personal identifiers</li>
+          <li>Location data</li>
+          <li>Device identifiers or advertising ID</li>
+          <li>Contacts, photos or camera data</li>
+          <li>Sound recordings (see section 4 for how the microphone is used)</li>
+          <li>Usage analytics or behavioural data</li>
+          <li>IP address or network information</li>
+        </ul>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">2</span>Information Stored on Your Device</h2>
+        <p>To save your progress, some information is kept <strong>only in your device's local storage</strong>:</p>
+        <ul>
+          <li>The nights you have unlocked, your notebook, coins and items</li>
+          <li>Your scores and the endings you have seen</li>
+          <li>Your language, sound, vibration and reminder settings</li>
+          <li>Whether you own the full game</li>
+        </ul>
+        <p style="margin-top:0.75rem;">This information does not reach us. If device backup is turned on, your operating system may include it in your own Google or iCloud backup. You can erase it with "Erase all progress" in the game's settings, or by uninstalling the game.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">3</span>Third-Party Services</h2>
+        <p>The application contains <strong>no advertising network, no analytics tool and no social media integration</strong>. It uses the following services of the store you downloaded it from:</p>
+        <ul>
+          <li><strong>Purchase</strong> — The first three nights and the daily night are free. The rest opens with a single one-time purchase, handled entirely by Google Play or the App Store. We never see your name, card or payment details. The game only learns whether the purchase exists, so it can be restored on a new device.</li>
+          <li><strong>Leaderboards and achievements</strong> — If they are available and you are signed in to Google Play Games or Game Center, your scores and achievements may be sent to that service under your own account.</li>
+          <li><strong>Rating request</strong> — The game may once show the store's own rating window. We do not see who rated.</li>
+        </ul>
+        <p style="margin-top:0.75rem;">These services are governed by the privacy policies of <a href="https://policies.google.com/privacy" class="legal-link" target="_blank" rel="noopener noreferrer">Google</a> and <a href="https://www.apple.com/legal/privacy/" class="legal-link" target="_blank" rel="noopener noreferrer">Apple</a>. The stores show us overall statistics such as the number of installs, purchases and crashes. These figures do not identify you.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">4</span>Device Features</h2>
+        <p>The application uses these device features. None of them sends data anywhere.</p>
+        <ul>
+          <li><strong>Microphone (optional)</strong> — Asked for only in the last scene, to notice whether you are breathing onto the glass. The loudness is checked on your device at that moment. Sound is never recorded, stored or sent. If you say no, you can finish the scene with your finger.</li>
+          <li><strong>Motion sensors</strong> — To tilt the picture and to notice whether you keep the phone still. Can be turned off in the settings.</li>
+          <li><strong>Notifications (optional)</strong> — If you turn on the 22:00 reminder, your device schedules it by itself. No server is involved.</li>
+          <li><strong>Device clock</strong> — Some events in the game depend on the time of day. The time is only read, never sent.</li>
+          <li><strong>Vibration</strong> — For in-game feedback. Can be turned off in the settings.</li>
+          <li><strong>Sharing</strong> — A result card is created on your device and leaves it only if you choose to share it.</li>
+        </ul>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">5</span>Children's Privacy</h2>
+        <p>Night Kiosk is a horror game and is not directed at children under 13. Because the application collects no data from anyone, it collects no data from children either.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">6</span>Your Rights</h2>
+        <p>Since we collect no personal data, there is nothing to request deletion, correction or portability of — we hold no data about you.</p>
+        <p>As no personal data is processed by us, GDPR data subject rights (access, rectification, erasure, portability) do not apply in practice.</p>
+        <p>You can delete your locally stored progress at any time: from the game's settings, by uninstalling the app, or by clearing the app's data in your device settings. For purchase records, contact Google Play or the App Store.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">7</span>Changes</h2>
+        <p>If this policy changes, the updated version will be published on this page and the date above will be revised. If a feature that collects data is ever added, for example analytics or advertising, it will be described here before the app update.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">8</span>Contact</h2>
+        <ul class="contact-detail-list">
+          <li>
+            <span class="label">Official Support Email</span>
+            <span class="value"><a href="mailto:contact@articgamestudio.com" class="legal-link">contact@articgamestudio.com</a></span>
+          </li>
+          <li>
+            <span class="label">Studio</span>
+            <span class="value">Artic Game Studio &mdash; Uskudar, Istanbul, Turkiye</span>
+          </li>
+          <li>
+            <span class="label">Developer</span>
+            <span class="value">Hamza Mucahit Caltili</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- ===== TURKISH / TÜRKÇE ===== -->
+    <div class="lang-divider" id="tr"><span>🇹🇷 Türkçe / Turkish</span></div>
+
+    <div lang="tr">
+    <div class="kvkk-badge">KVKK &amp; Türkiye</div>
+    <div style="margin-bottom:2rem;">
+      <div class="section-tag">Yasal</div>
+      <h2 style="font-family:var(--font-display);font-size:clamp(1.5rem,4vw,2.2rem);font-weight:800;letter-spacing:-0.02em;margin-bottom:0.5rem;">Gizlilik <span class="gradient-text">Politikası</span></h2>
+      <p style="color:var(--text-muted);font-size:0.88rem;">Son güncelleme: 27 Aralık 2026 &nbsp;&middot;&nbsp; Geliştirici: Artic Game Studio (Hamza Mücahit Çaltılı)</p>
+    </div>
+
+    <div class="app-id-block" style="border-color:rgba(220,38,38,0.2);background:rgba(220,38,38,0.04);">
+      Bu Gizlilik Politikası, <strong>Artic Game Studio</strong> tarafından Android ve iOS için yayımlanan <strong>Night Kiosk</strong> (<code>com.articgamestudio.nightkiosk</code>) mobil uygulamasına aittir.
+    </div>
+
+    <div class="tr-intro-block">
+      <strong>Night Kiosk aracılığıyla hiçbir kişisel veri toplamıyor, saklamıyor ve paylaşmıyoruz.</strong>
+      <br /><br />
+      Oyun cihazınızda çalışır ve çevrimdışı oynanır. Hesap gerektirmez, reklam göstermez, analitik içermez. İnternete yalnızca mağazanın kendi hizmetleri için bağlanır: tek seferlik satın alma, skor tabloları ve puanlama penceresi.
+    </div>
+
+    <div class="legal-body" style="margin-top:0;">
+
+      <div class="legal-section">
+        <h2><span class="section-num">1</span>Toplamadığımız Veriler</h2>
+        <p>Bu uygulama aşağıdakilerin <strong>hiçbirini</strong> toplamaz:</p>
+        <ul>
+          <li>Ad, e-posta adresi veya diğer kişisel tanımlayıcılar</li>
+          <li>Konum verisi</li>
+          <li>Cihaz tanımlayıcıları veya reklam kimliği</li>
+          <li>Kişiler, fotoğraflar veya kamera verisi</li>
+          <li>Ses kaydı (mikrofonun nasıl kullanıldığı 4. bölümde)</li>
+          <li>Kullanım analitiği veya davranışsal veri</li>
+          <li>IP adresi veya ağ bilgisi</li>
+        </ul>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">2</span>Cihazınızda Saklanan Bilgiler</h2>
+        <p>İlerlemenizi kaydetmek için bazı bilgiler <strong>yalnızca cihazınızın yerel depolama alanında</strong> saklanır:</p>
+        <ul>
+          <li>Açtığınız geceler, defteriniz, paranız ve eşyalarınız</li>
+          <li>Skorlarınız ve gördüğünüz sonlar</li>
+          <li>Dil, ses, titreşim ve hatırlatma ayarlarınız</li>
+          <li>Tam oyuna sahip olup olmadığınız</li>
+        </ul>
+        <p style="margin-top:0.75rem;">Bu bilgiler bize ulaşmaz. Cihaz yedeklemesi açıksa işletim sisteminiz bunları kendi Google veya iCloud yedeğinize ekleyebilir. Oyunun ayarlarındaki “Tüm ilerlemeyi sil” ile ya da oyunu kaldırarak silebilirsiniz.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">3</span>Üçüncü Taraf Hizmetler</h2>
+        <p>Uygulamada <strong>reklam ağı, analitik aracı ve sosyal medya entegrasyonu yoktur</strong>. İndirdiğiniz mağazanın şu hizmetlerini kullanır:</p>
+        <ul>
+          <li><strong>Satın alma</strong> — İlk üç gece ve günün gecesi ücretsizdir. Gerisi, tamamen Google Play veya App Store üzerinden yapılan tek seferlik bir satın almayla açılır. Adınızı, kartınızı veya ödeme bilgilerinizi görmeyiz. Oyun, yeni cihazda geri yükleyebilmek için yalnızca satın almanın var olup olmadığını öğrenir.</li>
+          <li><strong>Skor tabloları ve başarımlar</strong> — Kullanılabiliyorsa ve Google Play Games veya Game Center hesabınız açıksa skorlarınız ve başarımlarınız kendi hesabınızla o hizmete gönderilebilir.</li>
+          <li><strong>Puan isteği</strong> — Oyun bir kez mağazanın kendi puanlama penceresini gösterebilir. Kimin puan verdiğini görmeyiz.</li>
+        </ul>
+        <p style="margin-top:0.75rem;">Bu hizmetler <a href="https://policies.google.com/privacy" class="legal-link" target="_blank" rel="noopener noreferrer">Google</a> ve <a href="https://www.apple.com/legal/privacy/" class="legal-link" target="_blank" rel="noopener noreferrer">Apple</a> gizlilik politikalarına tabidir. Mağazalar bize yükleme, satın alma ve kilitlenme sayısı gibi genel istatistikleri gösterir. Bu sayılar sizi tanımlamaz.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">4</span>Cihaz Özellikleri</h2>
+        <p>Uygulama şu cihaz özelliklerini kullanır. Hiçbiri bir yere veri göndermez.</p>
+        <ul>
+          <li><strong>Mikrofon (isteğe bağlı)</strong> — İzin yalnızca son sahnede, cama nefes verip vermediğinizi anlamak için istenir. Sesin yüksekliği o anda cihazınızda ölçülür. Ses kaydedilmez, saklanmaz ve gönderilmez. İzin vermezseniz sahneyi parmağınızla bitirebilirsiniz.</li>
+          <li><strong>Hareket algılayıcıları</strong> — Görüntüyü eğmek ve telefonu sabit tutup tutmadığınızı anlamak için. Ayarlardan kapatılabilir.</li>
+          <li><strong>Bildirimler (isteğe bağlı)</strong> — 22.00 hatırlatmasını açarsanız cihazınız bunu kendi zamanlar. Sunucu kullanılmaz.</li>
+          <li><strong>Cihaz saati</strong> — Oyundaki bazı olaylar günün saatine bağlıdır. Saat yalnızca okunur, gönderilmez.</li>
+          <li><strong>Titreşim</strong> — Oyun içi geri bildirim için. Ayarlardan kapatılabilir.</li>
+          <li><strong>Paylaşma</strong> — Sonuç kartı cihazınızda oluşturulur, yalnızca siz paylaşmayı seçerseniz cihazdan çıkar.</li>
+        </ul>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">5</span>Çocukların Gizliliği</h2>
+        <p>Night Kiosk bir korku oyunudur ve 13 yaşın altındaki çocuklara yönelik değildir. Uygulama hiç kimseden veri toplamadığı için çocuklardan da veri toplamaz.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">6</span>Haklarınız &amp; KVKK</h2>
+        <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında tarafımızca kişisel veri işlenmediğinden, erişim, düzeltme, silme veya taşınabilirlik hakkı pratikte uygulanamamaktadır — hakkınızda hiçbir veri bulundurmuyoruz.</p>
+        <p>Tarafımızca kişisel veri işlenmediğinden GDPR kapsamındaki veri sahibi hakları (erişim, düzeltme, silme, taşınabilirlik) da pratikte geçerli değildir.</p>
+        <p>Yerel olarak saklanan ilerlemenizi istediğiniz zaman silebilirsiniz: oyunun ayarlarından, uygulamayı kaldırarak ya da cihaz ayarlarından uygulama verilerini temizleyerek. Satın alma kayıtları için Google Play veya App Store ile iletişime geçin.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">7</span>Değişiklikler</h2>
+        <p>Bu politikada değişiklik yapılması hâlinde güncel sürüm bu sayfada yayımlanacak ve yukarıdaki tarih güncellenecektir. Analitik veya reklam gibi veri toplayan bir özellik eklenirse, uygulama güncellemesinden önce burada açıklanacaktır.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2><span class="section-num">8</span>İletişim</h2>
+        <ul class="contact-detail-list">
+          <li>
+            <span class="label">Destek E-postası</span>
+            <span class="value"><a href="mailto:contact@articgamestudio.com" class="legal-link">contact@articgamestudio.com</a></span>
+          </li>
+          <li>
+            <span class="label">Stüdyo</span>
+            <span class="value">Artic Game Studio &mdash; Üsküdar, İstanbul, Türkiye</span>
+          </li>
+          <li>
+            <span class="label">Geliştirici</span>
+            <span class="value">Hamza Mücahit Çaltılı</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="logo.svg" alt="" class="footer-logo-img" aria-hidden="true" />
+        <span>&copy; 2026 Artic Game Studio. All rights reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html" id="gpsa-footer-privacy">Privacy Policy</a>
+        <a href="terms.html" id="gpsa-footer-terms">Terms of Service</a>
+        <a href="index.html#contact" id="gpsa-footer-contact">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
