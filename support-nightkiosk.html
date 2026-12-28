@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Help and contact for Night Kiosk, the one-button horror game by Artic Game Studio." />
+  <title>Support — Night Kiosk | Artic Game Studio</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .legal-page { padding: 9rem 0 6rem; min-height: 100vh; }
+    .legal-header { margin-bottom: 3rem; }
+    .legal-header h1 {
+      font-family: var(--font-display); font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 800; letter-spacing: -0.02em; margin-bottom: 0.5rem;
+    }
+    .legal-header p { color: var(--text-muted); font-size: 0.88rem; }
+    .legal-body {
+      background: var(--bg-glass);
+      border: 1px solid var(--bg-glass-border);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.75rem, 4vw, 3rem);
+      display: flex; flex-direction: column; gap: 0;
+    }
+    .legal-section {
+      padding: 1.75rem 0;
+      border-bottom: 1px solid var(--bg-glass-border);
+    }
+    .legal-section:first-child { padding-top: 0; }
+    .legal-section:last-child { padding-bottom: 0; border-bottom: none; }
+    .legal-section h2 {
+      font-family: var(--font-display); font-size: 1.1rem; font-weight: 700;
+      margin-bottom: 0.85rem; color: var(--text-primary);
+      display: flex; align-items: center; gap: 0.6rem;
+    }
+    .legal-section h2 .section-num {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 28px; height: 28px; flex-shrink: 0;
+      background: rgba(124,58,237,0.14);
+      border: 1px solid rgba(124,58,237,0.28);
+      border-radius: 8px;
+      font-size: 0.75rem; color: var(--purple-400); font-weight: 800;
+    }
+    .legal-section p, .legal-section ul {
+      color: var(--text-secondary); font-size: 0.93rem; line-height: 1.8;
+    }
+    .legal-section p + p { margin-top: 0.75rem; }
+    .legal-section ul { padding-left: 1.4rem; display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.5rem; }
+    .legal-section li::marker { color: var(--purple-400); }
+    .legal-section strong { color: var(--text-primary); font-weight: 700; }
+    .contact-detail-list { list-style: none !important; padding-left: 0 !important; }
+    .contact-detail-list li {
+      display: flex; align-items: flex-start; gap: 0.6rem;
+      padding: 0.45rem 0.75rem;
+      background: rgba(255,255,255,0.03);
+      border-radius: 8px; margin-bottom: 0.4rem;
+    }
+    .contact-detail-list li span.label {
+      color: var(--text-muted); font-size: 0.82rem; min-width: 180px; flex-shrink: 0;
+    }
+    .contact-detail-list li span.value {
+      color: var(--text-secondary); font-size: 0.88rem; word-break: break-all;
+    }
+    .legal-link { color: var(--purple-400); transition: color 0.2s; }
+    .legal-link:hover { color: var(--purple-500); }
+    .back-link {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: var(--purple-400); font-size: 0.88rem; font-weight: 600;
+      margin-bottom: 2.5rem; transition: gap 0.2s ease;
+    }
+    .back-link:hover { gap: 12px; }
+    .intro-block {
+      background: rgba(124,58,237,0.07);
+      border: 1px solid rgba(124,58,237,0.18);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.5rem;
+      color: var(--text-secondary); font-size: 0.92rem; line-height: 1.8;
+      margin-bottom: 1.5rem;
+    }
+    .game-badge {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: rgba(124,58,237,0.12);
+      border: 1px solid rgba(124,58,237,0.25);
+      border-radius: var(--radius-full);
+      padding: 0.35rem 1rem;
+      font-size: 0.8rem; font-weight: 700; color: var(--purple-400);
+      margin-bottom: 1rem;
+      letter-spacing: 0.04em;
+    }
+    .platform-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+    .platform-badge {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--bg-glass-border);
+      border-radius: 8px;
+      padding: 0.3rem 0.75rem;
+      font-size: 0.78rem; font-weight: 600; color: var(--text-muted);
+    }
+    .app-id-block {
+      background: rgba(52,168,83,0.06);
+      border: 1px solid rgba(52,168,83,0.2);
+      border-radius: var(--radius-md);
+      padding: 0.9rem 1.25rem;
+      color: var(--text-secondary); font-size: 0.88rem; line-height: 1.7;
+      margin-bottom: 1.25rem;
+    }
+    .app-id-block code {
+      font-family: 'Courier New', monospace;
+      font-size: 0.83rem; color: #34a853;
+      background: rgba(52,168,83,0.1);
+      padding: 0.1rem 0.4rem; border-radius: 4px;
+    }
+    /* Language divider */
+    .lang-divider {
+      display: flex; align-items: center; gap: 1rem;
+      margin: 3.5rem 0 2rem;
+    }
+    .lang-divider::before, .lang-divider::after {
+      content: ''; flex: 1;
+      height: 1px; background: var(--bg-glass-border);
+    }
+    .lang-divider span {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      font-size: 0.78rem; font-weight: 700; color: var(--text-muted);
+      letter-spacing: 0.08em; text-transform: uppercase;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--bg-glass-border);
+      border-radius: var(--radius-full);
+      padding: 0.3rem 1rem;
+    }
+    .tr-intro-block {
+      background: rgba(220,38,38,0.05);
+      border: 1px solid rgba(220,38,38,0.15);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.5rem;
+      color: var(--text-secondary); font-size: 0.92rem; line-height: 1.8;
+      margin-bottom: 1.5rem;
+    }
+    .kvkk-badge {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: rgba(220,38,38,0.08);
+      border: 1px solid rgba(220,38,38,0.2);
+      border-radius: var(--radius-full);
+      padding: 0.3rem 0.85rem;
+      font-size: 0.75rem; font-weight: 700; color: #f87171;
+      margin-bottom: 0.75rem; letter-spacing: 0.04em;
+    }
+  </style>
+</head>
+<body class="loaded">
+<div class="noise-overlay" aria-hidden="true"></div>
+
+<nav class="nav scrolled" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo" aria-label="Artic Game Studio">
+      <img src="logo.svg" alt="Artic Game Studio Logo" class="nav-logo-img" />
+      <span class="nav-logo-text">Artic Game Studio</span>
+    </a>
+    <div class="nav-center">
+      <a href="privacy.html" class="nav-link" id="nav-priv">Privacy Policy</a>
+      <a href="terms.html" class="nav-link" id="nav-terms">Terms of Service</a>
+      <a href="support-nightkiosk.html" class="nav-link" id="nav-contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main class="legal-page">
+  <div class="container">
+    <div class="legal-header">
+      <h1>Night Kiosk <span class="gradient-text">Support</span></h1>
+      <p style="margin-top:0.75rem;">Artic Game Studio, Istanbul &nbsp;&middot;&nbsp; <a href="mailto:contact@articgamestudio.com?subject=Night%20Kiosk" class="legal-link">contact@articgamestudio.com</a></p>
+    </div>
+
+    <div class="legal-body">
+
+      <div class="legal-section">
+        <h2>Contact</h2>
+        <p>Write to <a href="mailto:contact@articgamestudio.com?subject=Night%20Kiosk" class="legal-link">contact@articgamestudio.com</a>. Tell us your phone or tablet model and what happened. A screenshot helps.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2>I bought the full game and the nights are still locked</h2>
+        <p>Open <strong>Settings</strong> on the main menu (top right) and tap <strong>Restore purchase</strong>. Use the same Apple or Google account you paid with, and stay online while it checks.</p><p>If it still says no purchase was found, send us an email with the date of the purchase. Please do not send card details.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2>Can I use it on another device?</h2>
+        <p>Yes. Install the game with the same Apple or Google account and tap <strong>Restore purchase</strong>. The purchase moves with your account. Your night and coins stay on the old device.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2>How do I get a refund?</h2>
+        <p>Payments are handled by the stores. On iPhone and iPad use <a href="https://reportaproblem.apple.com" class="legal-link">reportaproblem.apple.com</a>. On Android open your order history in Google Play.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2>What is free?</h2>
+        <p>Nights 1 to 3 and the daily night are free. One payment opens nights 4 to 20, three endings and the endless night. There are no ads and no other purchases.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2>Flashing images and shaking</h2>
+        <p>The game has jumpscares and flashing images. In <strong>Settings</strong> you can turn on the option that reduces shaking and flashing.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2>There is no sound</h2>
+        <p>On iPhone, check the silent switch. The game follows it. Then check that sound is on in <strong>Settings</strong>.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2>The microphone</h2>
+        <p>The game asks for it only in the last scene, to notice whether you breathe onto the glass. Nothing is recorded or sent. If you say no, you can finish the scene with your finger.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2>Start over</h2>
+        <p>In <strong>Settings</strong>, choose <strong>Erase all progress</strong>. Your purchase and language stay.</p>
+      </div>
+
+    </div>
+
+    <div class="legal-header" lang="tr" style="margin-top:4rem;">
+      <h1>Night Kiosk <span class="gradient-text">Destek</span></h1>
+    </div>
+    <div class="legal-body" lang="tr">
+
+      <div class="legal-section">
+        <h2>İletişim</h2>
+        <p><a href="mailto:contact@articgamestudio.com?subject=Night%20Kiosk" class="legal-link">contact@articgamestudio.com</a> adresine yaz. Telefon ya da tablet modelini ve ne olduğunu anlat. Ekran görüntüsü işi kolaylaştırır.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2>Tam oyunu aldım, geceler hâlâ kilitli</h2>
+        <p>Ana menüde sağ üstteki <strong>Ayarlar</strong>ı aç, <strong>Satın almayı geri yükle</strong>ye bas. Ödemeyi yaptığın Apple ya da Google hesabını kullan ve bu sırada internete bağlı kal.</p><p>Yine de satın alma bulunamazsa, satın alma tarihini yazarak bize e-posta gönder. Kart bilgisi gönderme.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2>Başka cihazda kullanabilir miyim?</h2>
+        <p>Evet. Oyunu aynı hesapla kur ve <strong>Satın almayı geri yükle</strong>ye bas. Satın alma hesabınla taşınır. Kaldığın gece ve paraların eski cihazda kalır.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2>Para iadesi</h2>
+        <p>Ödemeleri mağazalar yönetir. iPhone ve iPad için <a href="https://reportaproblem.apple.com" class="legal-link">reportaproblem.apple.com</a>, Android için Google Play sipariş geçmişini kullan.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2>Ne ücretsiz?</h2>
+        <p>İlk üç gece ve günün gecesi ücretsiz. Tek ödeme 4. geceden 20. geceye kadar olan geceleri, üç sonu ve bitmeyen geceyi açar. Reklam ve başka satın alma yok.</p>
+      </div>
+
+      <div class="legal-section">
+        <h2>Parlama ve sarsıntı</h2>
+        <p>Oyunda ani korkutma ve parlayan görüntü var. <strong>Ayarlar</strong>dan sarsıntı ve parlamayı azaltabilirsin.</p>
+      </div>
+
+    </div>
+    <p style="margin-top:2rem;color:var(--text-muted);font-size:0.88rem;"><a href="privacy-nightkiosk.html" class="legal-link">Night Kiosk privacy policy</a></p>
+  </div>
+</main>
+
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="logo.svg" alt="" class="footer-logo-img" aria-hidden="true" />
+        <span>&copy; 2026 Artic Game Studio. All rights reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="privacy.html" id="gpsa-footer-privacy">Privacy Policy</a>
+        <a href="terms.html" id="gpsa-footer-terms">Terms of Service</a>
+        <a href="support-nightkiosk.html" id="gpsa-footer-contact">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
